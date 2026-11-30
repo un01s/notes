@@ -1,7 +1,7 @@
 ---
 title: "Blue Friday"
 date: 2026-11-23T05:18:07-06:00
-tags: ["Charles Mackay", "complex system", "blue friday", "neoliberalism", "NVDA", "AI bubble", "george carlin", "James C. Scott", "Nancy Isenberg"]
+tags: ["John Maynard Keynes", "Charles Mackay", "complex system", "blue friday", "neoliberalism", "NVDA", "AI bubble", "george carlin", "James C. Scott", "Nancy Isenberg"]
 draft: false
 ---
 
