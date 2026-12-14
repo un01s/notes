@@ -19,6 +19,14 @@ Don McLean, most well known for American Pie (1971), has passed away aged 81. BB
 
 ### notes
 
+* [NASA Chandra X-ray observatory](https://chandra.si.edu/photo/2026/galaxies/)
+
+* [Nature 2026 best science photos](https://www.nature.com/immersive/d41586-026-03984-2/index.html)
+
+* [SciAm 2025](https://www.scientificamerican.com/article/the-best-space-photos-of-2025-reveal-the-most-jaw-dropping-views-of-the/)
+
+* [my modern met 2026 best photos](https://mymodernmet.com/best-photos-of-2026/)
+
 * [image splitter online, github](https://yeuk.github.io/splitImage/)
 
 * [pykamia: magic-circle-art](https://github.com/shinakami/magic-circle-art)
