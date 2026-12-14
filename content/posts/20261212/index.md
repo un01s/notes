@@ -7,6 +7,10 @@ draft: false
 
 > So, what’s it like in the real world? Well, the food is better, but beyond that, I don’t recommend it. -- Bill Watterson (creator of comic strip Calvin and Hobbes), Kenyon College Commencement speech, May 20, 1990
 
+> 任凭弱水三千，我只取一瓢饮。（专一？）--  《红楼梦·第九十一回》 
+
+> 机关算尽太聪明，反算了卿卿性命。
+
 ![american pie](albumAmericanPie.jpeg)
 
 One of the most popular lyrics is the song “the day the music died,” which is meant to be a metaphor for the “**loss of American innocence**,” as the country was going through a political upheaval in the early 1970s amid the civil rights marches and political assassinations.
@@ -14,6 +18,16 @@ One of the most popular lyrics is the song “the day the music died,” which i
 Don McLean, most well known for American Pie (1971), has passed away aged 81. BBC: "McLean wrote American Pie when he was just 24 years old, and its cryptic, poetic verses quickly transfixed an entire culture - despite its eight-minute length. Full of disparate images and characters, the ballad reflects on the experiences of the American generation who lived through the painful transition from the innocent 1950s to the turbulent 1970s. At the centre is an event that occurred when McLean was 13: The 1959 plane crash that killed musicians Buddy Holly, Ritchie Valens, and JP Richardson (known as The Big Bopper)."
 
 ### notes
+
+* [image splitter online, github](https://yeuk.github.io/splitImage/)
+
+* [pykamia: magic-circle-art](https://github.com/shinakami/magic-circle-art)
+
+* [easyeda pro](https://pro.easyeda.com/editor)
+
+* [NASA: astronomy picture of the day, archive](https://science.nasa.gov/apod/archive/)
+
+> [James Webb Space Telescope: cosmic tornado](https://thedebrief.org/astronomy/james-webb-space-telescope-reveals-cosmic-tornado-and-hidden-galaxy-in-striking-new-images)
 
 * [Cerberus](https://en.wikipedia.org/wiki/Cerberus)
 
