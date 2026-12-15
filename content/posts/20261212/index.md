@@ -17,11 +17,19 @@ One of the most popular lyrics is the song “the day the music died,” which i
 
 Don McLean, most well known for American Pie (1971), has passed away aged 81. BBC: "McLean wrote American Pie when he was just 24 years old, and its cryptic, poetic verses quickly transfixed an entire culture - despite its eight-minute length. Full of disparate images and characters, the ballad reflects on the experiences of the American generation who lived through the painful transition from the innocent 1950s to the turbulent 1970s. At the centre is an event that occurred when McLean was 13: The 1959 plane crash that killed musicians Buddy Holly, Ritchie Valens, and JP Richardson (known as The Big Bopper)."
 
+### news
+
+* 2026-12-15: Oracle (ORCL) stock rose about 6% in premarket trading on Tuesday after the database and cloud computing giant reported fiscal second quarter revenue of $22.09 billion, above Wall Street's expectations of $21.3 billion. Adjusted earnings were $2.04 per share for the quarter ended in November, compared with the $1.89 analysts expected.
+
 ### notes
+
+* memory-chip price
+
+> During his final earnings call, Tim Cook warned that Apple was caught in what he called a "hundred-year flood" in memory-chip pricing — a crisis fueled largely by the enormous appetite of AI data centers.
 
 * 房向东: 鲁迅生前死后皆“不行”
 
-> 鲁迅看穿了这种选择性公正。他不会因为对方属于某个阵营，就放弃自己的判断。论敌说的话未必全错，同道说的话也未必全对。是非不能随着队伍的变化而变化。这一点，恰恰是鲁迅最让某些左翼批评家感到不爽所在：他们希望鲁迅成为一支枪，甚至成为他们手中的一支枪，枪口应该始终朝向共同的敌人。鲁迅不是枪，不是敲门砖，不是谁的工具；鲁迅不是甲方不是乙方，鲁迅就是鲁迅；鲁迅“横站”着，既盯着右边，又盯着左边，枪口朝向哪里，由自己掌控。
+> 鲁迅看穿了这种选择性公正。他不会因为对方属于某个阵营，就放弃自己的判断。**论敌说的话未必全错，同道说的话也未必全对**。是非不能随着队伍的变化而变化。这一点，恰恰是鲁迅最让某些左翼批评家感到不爽所在：他们希望鲁迅成为一支枪，甚至成为他们手中的一支枪，枪口应该始终朝向共同的敌人。鲁迅不是枪，不是敲门砖，不是谁的工具；鲁迅不是甲方不是乙方，鲁迅就是鲁迅；鲁迅“横站”着，既盯着右边，又盯着左边，枪口朝向哪里，由自己掌控。
 
 > 潘梓年要求鲁迅改变批评的对象，掉转枪口；冯雪峰则进一步要求鲁迅放弃自我，改变自己的思想状态。前者要求他把锋芒收回来，后者希望他把自我交出去。一个嫌他左得不够彻底，一个嫌他还不够工具化。
 
@@ -53,7 +61,7 @@ Don McLean, most well known for American Pie (1971), has passed away aged 81. BB
 
 > 第三层代码：“穷人去急诊就行了”？这是一个极其昂贵的自欺欺人
 
-> 那一半“对”的部分，来自一条叫 EMTALA 的法律。它确实规定：急诊室必须对所有人进行**“稳定治疗（Stabilize）”**，不能见死不救。请死死盯住这个关键词：Stabilize（维稳）。法律从来没说过要 Cure（治愈）。作为一名肿瘤科医生，我可以负责任地告诉你：现代社会导致死亡的主要疾病 癌症、心衰、慢阻肺、肾衰竭， 根本不是靠一次急诊就能解决的。
+> 那一半“对”的部分，来自一条叫 EMTALA 的法律。它确实规定：急诊室必须对所有人进行**"稳定治疗Stabilize"**，不能见死不救。请死死盯住这个关键词：Stabilize（维稳）。法律从来没说过要 Cure（治愈）。作为一名肿瘤科医生，我可以负责任地告诉你：现代社会导致死亡的主要疾病 癌症、心衰、慢阻肺、肾衰竭， 根本不是靠一次急诊就能解决的。
 
 > 所谓的“穷人可以去急诊”，对应的现实是：系统接受你在“快死的时候被推入急诊室抢救”，但不负责你之后那长达几年、需要花费几十万美金的抗癌治疗。这不叫保障，这只是文明社会“不敢明面上看着人死在马路边”的一块遮羞布而已。
 
