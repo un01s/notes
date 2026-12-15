@@ -23,6 +23,8 @@ Don McLean, most well known for American Pie (1971), has passed away aged 81. BB
 
 ### notes
 
+* book: Fred D. Gray, Bus Ride to Justice: Changing the System by the System : The Life and Works of Fred D. Gray Preacher, Attorney, Politician
+
 * memory-chip price
 
 > During his final earnings call, Tim Cook warned that Apple was caught in what he called a "hundred-year flood" in memory-chip pricing — a crisis fueled largely by the enormous appetite of AI data centers.
