@@ -1,7 +1,7 @@
 ---
 title: "the day the music died"
 date: 2026-12-12T06:24:47-06:00
-tags: ["music", "Don McLean", "Bill Watterson"]
+tags: ["music", "Don McLean", "Bill Watterson", "NVDA"]
 draft: false
 ---
 
@@ -11,6 +11,10 @@ draft: false
 
 > 机关算尽太聪明，反算了卿卿性命。
 
+> 自己的死亡总是一点一点的，而别人的死都是一下子。
+
+> Every pattern basically has a name. If it continues down, it’s downtrend. If it changes direction like today it could be a rebound. But guess what, it can also be the beginning of a structural change to the uptrend. Whatever happens they will call it a name and act **like they knew what’s going to happen**.
+
 ![american pie](albumAmericanPie.jpeg)
 
 One of the most popular lyrics is the song “the day the music died,” which is meant to be a metaphor for the “**loss of American innocence**,” as the country was going through a political upheaval in the early 1970s amid the civil rights marches and political assassinations.
@@ -19,9 +23,69 @@ Don McLean, most well known for American Pie (1971), has passed away aged 81. BB
 
 ### news
 
+
+* 2026-12-16: US stock futures rose in premarket trading on Wednesday as a sell-off and market rotation took a breather. Futures on the Dow Jones Industrial Average gained 0.1% after the benchmark index turned negative for the year. Futures on the S&P 500 and the Nasdaq-100 added 0.5% and 1%, respectively, after posting losses on Tuesday.
+
+![nvda-stock](s-nvda.png)
+
+![nvda](nvdaCartoon.png)
+
+* 2026-12-15: Dow tumbles nearly 800 points, it's below 50k and wipes out 2026 gains. Nvidia is down 36% this year and 50% from its October high. **$2.9 trillion in market value gone in 49 trading days.**
+
+![20261215](20261215index.png)
+
 * 2026-12-15: Oracle (ORCL) stock rose about 6% in premarket trading on Tuesday after the database and cloud computing giant reported fiscal second quarter revenue of $22.09 billion, above Wall Street's expectations of $21.3 billion. Adjusted earnings were $2.04 per share for the quarter ended in November, compared with the $1.89 analysts expected.
 
 ### notes
+
+* [statistics: Darren Dahly on bsky.app](https://bsky.app/profile/statsepi.bsky.social/post/3n4uays5ny22j)
+
+> Rafe Meager: knowledge is a curse 
+
+> Steve Zero: If you’re a scientist who doesn’t understand relevant statistics then you’re not a real scientist.
+
+> Richard Tol: statistical ignorance is a bliss
+
+> [reddit: r/AskStatistics u/nimo032 2026/12/16: The more I learn about statistics, the more I see that everything is done badly. Don’t statisticians find this depressing?](https://www.reddit.com/r/AskStatistics/comments/1ymkoqs/the_more_i_learn_about_statistics_the_more_i_see/)
+
+> mineaum: **All models are wrong but some may be useful** - or how does the phrase go? You gotta try for the best analysis that is realistically feasible. 
+
+> efrique: You are standing in a modest sized room with a closed door and can see a few bits of bad practice -- and imagine it's nearly all in the room with you. Once you manage to open the door, you will see endless vistas of it, a stinking deluge of it.
+
+> efrique: Absolutely be prepared to criticize your own work. We are all wrong at times. Own that your past self didn't know things you later understood. We all should seek to improve over time. That absolutely leads to a degree of discomfort. If you're comfortable, you aren't changing. That doesnt mean what you did before was all wrong, but bits of it you might need to take issue with and it might need a caveat here and an asterisk there.
+
+* [the web we want](https://francescrossley.com/the-web-we-want-is-right-here/)
+
+> some interesting links
+
+* 2026-12-16: Anna's archive was shut down
+
+```
+Due to what appears to be an enforcement action, we are locked out of our servers. The volunteering team is fine, but without our servers or access to the data, we are unable to continue operations. This will likely be the end of Anna's Archive.
+
+Our data has for the most part been backed up by volunteers and a small number of companies. We will explore options to ensure its long-term preservation.
+
+As for donations, we are for the most part locked out of those too. The donations each month were barely enough to keep the servers running. We have a small amount of savings, which we will deploy towards long-term preservation.
+
+Unfortunately, we won't be able to refund any donations. If some day we are able to continue, we will do our best to honor existing memberships. We understand this is incredibly frustrating, and we are very sorry.
+
+For future official messages by Anna, we will leave you with her public key:
+
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+ 
+xjMEAAAAABYJKwYBBAHaRw8BAQdALQ/QcjyTg8kjI3qpoudsCX+jwh5tl2ExBBm0
+LgE9hHnNDkFubmEgQXJjaGl2aXN0wmEEExYIABMFAgAAAAAJENsxLDJ+WGBAAhsD
+AABppwEArVPP1JLxdnnahvHiiG6CpqnGdylqBDJ4YGwYcwP7Qk4BAIVFVYmd0aQg
+Yf6q+OhORfJN9w+ytvUQ/q3p2fSFweEL
+=keqc
+-----END PGP PUBLIC KEY BLOCK-----
+```
+
+* [electron impression, lightning in various objects](https://www.metafilter.com/215559/They-can-be-really-really-REALLY-negative)
+
+> check it out, very impressive!
+
+* [DS algo](https://github.com/MAZHARMIK/Interview_DS_Algo)
 
 * book: Fred D. Gray, Bus Ride to Justice: Changing the System by the System : The Life and Works of Fred D. Gray Preacher, Attorney, Politician
 
