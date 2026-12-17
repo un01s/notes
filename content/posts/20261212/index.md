@@ -38,6 +38,8 @@ Don McLean, most well known for American Pie (1971), has passed away aged 81. BB
 
 ### notes
 
+* [ocean of pdf](https://oceanofpdf.com/)
+
 * [statistics: Darren Dahly on bsky.app](https://bsky.app/profile/statsepi.bsky.social/post/3n4uays5ny22j)
 
 > Rafe Meager: knowledge is a curse 
@@ -60,26 +62,24 @@ Don McLean, most well known for American Pie (1971), has passed away aged 81. BB
 
 * 2026-12-16: Anna's archive was shut down
 
-```
-Due to what appears to be an enforcement action, we are locked out of our servers. The volunteering team is fine, but without our servers or access to the data, we are unable to continue operations. This will likely be the end of Anna's Archive.
+> Due to what appears to be an enforcement action, we are locked out of our servers. The volunteering team is fine, but without our servers or access to the data, we are unable to continue operations. This will likely be the end of Anna's Archive.
 
-Our data has for the most part been backed up by volunteers and a small number of companies. We will explore options to ensure its long-term preservation.
+> Our data has for the most part been backed up by volunteers and a small number of companies. We will explore options to ensure its long-term preservation.
 
-As for donations, we are for the most part locked out of those too. The donations each month were barely enough to keep the servers running. We have a small amount of savings, which we will deploy towards long-term preservation.
+> As for donations, we are for the most part locked out of those too. The donations each month were barely enough to keep the servers running. We have a small amount of savings, which we will deploy towards long-term preservation.
 
-Unfortunately, we won't be able to refund any donations. If some day we are able to continue, we will do our best to honor existing memberships. We understand this is incredibly frustrating, and we are very sorry.
+> Unfortunately, we won't be able to refund any donations. If some day we are able to continue, we will do our best to honor existing memberships. We understand this is incredibly frustrating, and we are very sorry.
 
-For future official messages by Anna, we will leave you with her public key:
+> For future official messages by Anna, we will leave you with her public key:
 
------BEGIN PGP PUBLIC KEY BLOCK-----
+> -----BEGIN PGP PUBLIC KEY BLOCK-----
  
-xjMEAAAAABYJKwYBBAHaRw8BAQdALQ/QcjyTg8kjI3qpoudsCX+jwh5tl2ExBBm0
-LgE9hHnNDkFubmEgQXJjaGl2aXN0wmEEExYIABMFAgAAAAAJENsxLDJ+WGBAAhsD
-AABppwEArVPP1JLxdnnahvHiiG6CpqnGdylqBDJ4YGwYcwP7Qk4BAIVFVYmd0aQg
-Yf6q+OhORfJN9w+ytvUQ/q3p2fSFweEL
-=keqc
------END PGP PUBLIC KEY BLOCK-----
-```
+> xjMEAAAAABYJKwYBBAHaRw8BAQdALQ/QcjyTg8kjI3qpoudsCX+jwh5tl2ExBBm0
+> LgE9hHnNDkFubmEgQXJjaGl2aXN0wmEEExYIABMFAgAAAAAJENsxLDJ+WGBAAhsD
+> AABppwEArVPP1JLxdnnahvHiiG6CpqnGdylqBDJ4YGwYcwP7Qk4BAIVFVYmd0aQg
+> Yf6q+OhORfJN9w+ytvUQ/q3p2fSFweEL
+> =keqc
+> -----END PGP PUBLIC KEY BLOCK-----
 
 * [electron impression, lightning in various objects](https://www.metafilter.com/215559/They-can-be-really-really-REALLY-negative)
 
