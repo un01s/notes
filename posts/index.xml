@@ -6,8 +6,21 @@
     <description>Recent content in Posts on un01s notes</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 06:24:47 -0600</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:23:48 -0600</lastBuildDate>
     <atom:link href="https://un01s.github.io/notes/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>fairy tale and utopia: 醉生梦死</title>
+      <link>https://un01s.github.io/notes/posts/20261221/</link>
+      <pubDate>Mon, 21 Dec 2026 05:23:48 -0600</pubDate>
+      <guid>https://un01s.github.io/notes/posts/20261221/</guid>
+      <description>&lt;h3 id=&#34;news&#34;&gt;news&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;2026-12-20: Broadcom XPU revenue for AI&lt;/li&gt;
+&lt;/ul&gt;
+&lt;blockquote&gt;
+&lt;p&gt;XPUs are the custom AI chips Broadcom designs for individual customers, while merchant GPUs are the off-the-shelf processors that Nvidia sells to anyone. Tan went further, saying that &amp;ldquo;the trend to XPU is actually going to accelerate and proliferate rather than stop,&amp;rdquo; and that Broadcom can improve its custom chips by two to three times with each generation&amp;hellip; Broadcom has not named all five frontier customers. Its known custom chip customers include Google, Meta and ByteDance, along with OpenAI, while Anthropic buys Google&amp;rsquo;s TPUs, which Broadcom helps in building. Benzinga&amp;rsquo;s analysis also suggests that the fifth frontier customer is not expected to generate revenue for Broadcom until fiscal 2029 and beyond. And together, Broadcom says that these five companies account for more than 80% of the AI workloads. Broadcom&amp;rsquo;s AI semiconductor revenue jumped 245% from a year earlier to $22.3 billion in the quarter that ended November 1, and the company also expects about $26 billion in the current quarter, according to Broadcom.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+    </item>
     <item>
       <title>the day the music died</title>
       <link>https://un01s.github.io/notes/posts/20261212/</link>
