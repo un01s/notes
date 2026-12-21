@@ -113,7 +113,7 @@ To get out of one.
 
 的确，每个人都能看到日月星辰、花草虫鸟，度过一生。那么，是不是每个人都能超越自己平凡的生命？
 
-···
+```
 Any Greek can get you into a labyrinth
 But it takes a hero to get out of one
 What’s true of labyrinths is true of course
@@ -123,9 +123,9 @@ Of love and memory. When you start remembering.
 而只有英雄才能走出
 迷宫所展现的
 和爱与记忆一样。当你开始记事。
-···
+```
 
-我只想做个诚实的孩子，好奇，玩耍，尽兴。读中文书，读英文书，观浩渺宇宙。
+我只想做个诚实的孩子，好奇，玩耍，尽兴。读英文书，观浩渺宇宙。
 
 * Saw Y: 罗素与释迦牟尼
 
