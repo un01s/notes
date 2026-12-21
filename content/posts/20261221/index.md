@@ -5,6 +5,8 @@ tags: ["fairy tale", "Jack Zipes", "Ernst Bloch", "Adorno", "AVGO", "vim"]
 draft: false
 ---
 
+![fairy tale](fairytale.jpeg)
+
 下了一晚上的雪，还没出门儿就看到外面比平时亮了许多。一路走过去，十厘米是肯定有了。一大早车很少，大多人家还没起来，人行道也自然没扫，于是沿着大路上的车轮印走。雪花还在飘，不小，雪花的影子贴着地从四面八方向路灯奔去，寂静无声。
 
 ### news
