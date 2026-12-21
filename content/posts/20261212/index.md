@@ -38,6 +38,20 @@ Don McLean, most well known for American Pie (1971), has passed away aged 81. BB
 
 ### notes
 
+* [Ernst Bloch, 1885-1977](https://en.wikipedia.org/wiki/Ernst_Bloch)
+
+* [Theodor W. Adorno, 1903-1969](https://en.wikipedia.org/wiki/Theodor_W._Adorno)
+
+* book: Patrick O'Brian, Master and Commander, 1959
+
+* book: David Grann, The Wager: A Tale of Shipwreck, Mutiny and Murder, 2023
+ 
+* book: Fred D.Gray, Bus ride to justice
+
+* book: Mary Henley Rubio, The Complete Journals of L.M. Montgomery: The PEI Years, 1889-1900
+ 
+* Fairy tales, J. Shannon, 1896" at Metropolitan Museum of Art., Detroit
+
 * [ocean of pdf](https://oceanofpdf.com/)
 
 * [statistics: Darren Dahly on bsky.app](https://bsky.app/profile/statsepi.bsky.social/post/3n4uays5ny22j)
@@ -73,7 +87,6 @@ Don McLean, most well known for American Pie (1971), has passed away aged 81. BB
 > For future official messages by Anna, we will leave you with her public key:
 
 > -----BEGIN PGP PUBLIC KEY BLOCK-----
- 
 > xjMEAAAAABYJKwYBBAHaRw8BAQdALQ/QcjyTg8kjI3qpoudsCX+jwh5tl2ExBBm0
 > LgE9hHnNDkFubmEgQXJjaGl2aXN0wmEEExYIABMFAgAAAAAJENsxLDJ+WGBAAhsD
 > AABppwEArVPP1JLxdnnahvHiiG6CpqnGdylqBDJ4YGwYcwP7Qk4BAIVFVYmd0aQg
