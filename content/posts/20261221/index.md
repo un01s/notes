@@ -1,15 +1,27 @@
 ---
 title: "fairy tale and utopia: 醉生梦死"
 date: 2026-12-21T05:23:48-06:00
-tags: ["fairy tale", "Jack Zipes", "Ernst Bloch", "Adorno", "AVGO", "vim"]
+tags: ["Marina Warner", "fairy tale", "Jack Zipes", "Ernst Bloch", "Adorno", "AVGO", "vim", "sam cooke", "Rachmaninov", "Giambattista Vico"]
 draft: false
 ---
 
 ![fairy tale](fairytale.jpeg)
 
+> As rational metaphysics teaches that man becomes all things by understanding them (*homo intelligentia fit omnia*), this imaginative metaphysics shows that man becomes all things by not understanding them (*homo non intelligendo fit omnia*). Perhaps the latter proposition is truer that the former, for when man understands he extends his mind and comprehend all things, but when he does not understand he makes things out of himself and becomes them by transforming himself into them. -- [Giambattista Vico, 1668-1744, Counter-Enlightenment](https://en.wikipedia.org/wiki/Giambattista_Vico), Principles of New Science, 1725
+
+> Verum esse ipsum factum. (truth is itself something made.) -- Giambattista Vico
+
 下了一晚上的雪，还没出门儿就看到外面比平时亮了许多。一路走过去，十厘米是肯定有了。一大早车很少，大多人家还没起来，人行道也自然没扫，于是沿着大路上的车轮印走。雪花还在飘，不小，雪花的影子贴着地从四面八方向路灯奔去，寂静无声。
 
+* [Sam Cooke - A Change Is Gonna Come](https://www.youtube.com/watch?v=wEBlaMOmKV4)
+
+* [best of Rachmaninov](https://www.classicfm.com/composers/rachmaninov/best-essential-works/)
+
 ### news
+
+* 2026-12-23: The Personal Consumption Expenditures Index — the Fed's preferred inflation gauge —rose 3.8% last month, compared with expectations for 3.7%, and held the same level as the prior month. Stripping out volatile energy and food prices, core inflation rose 3.4%, one tenth higher than expectations of the same level as October's 3.3%. Month over month, core inflation rose 0.2%, in line with expectations and down from 0.3%. Monthly headline inflation also clocked in higher than expected at 0.1% versus expectations for no change.
+
+* 2026-12-22: one thing obvious from Jensen Huang's comeback is "trust is a lot easier to lose than rebuild."
 
 * 2026-12-20: Broadcom XPU revenue for AI
 
@@ -49,7 +61,7 @@ draft: false
 
 > 他的第七交响曲（ E 大调, WAB 107）。在第四交响曲成功的首演后的秋天，他开始创作《第七交响曲》，用了两年时间完成了这部好评如潮、毫无争议、影响巨大的伟大作品。日后此交响曲成为他最受欢迎、演出频率最高的作品。这部作品不仅奠定了他在交响乐史上的大师地位，其深邃的宗教情感和精神升华以及哥特式大教堂般宏伟、对称的建筑美感也使其成为浪漫主义晚期交响曲的巅峰之作。全曲共四个乐章，演奏时间通常在65至70分钟左右。
 
-> 纵观人类的文明历史，无论是在文学、艺术、音乐、还是数学，受创造女神青睐的绝大多数是年青人。这是因为年青人最富有批评和创造的勇气。布鲁克纳的创作生涯是音乐史上罕见的也是最晚的“大器晚成”与“苦尽甘来”的写照，直到花甲之年才迎来辉煌。事实上，下一个成名晚的伟大作曲家是英国的爱德华·埃尔加（Edward Elgar）以《谜语变奏曲（Enigma Variations）》在42岁取得突破性的成功。当然大作曲家塞萨尔·弗兰克（César Franck）的成名年纪比较接近布鲁克纳，是在57岁以他的钢琴五重奏，而他在63岁写的献给朋友结婚的礼物《A大调小提琴奏鸣曲》更是室内乐里最为人所知的之一。
+> 纵观人类的文明历史，无论是在文学、艺术、音乐、还是数学，受创造女神青睐的绝大多数是年青人。这是因为年青人最富有批评和创造的勇气。布鲁克纳的创作生涯是音乐史上罕见的也是最晚的“大器晚成”与“苦尽甘来”的写照，直到花甲之年才迎来辉煌。事实上，下一个成名晚的伟大作曲家是英国的爱德华·埃尔加（Edward Elgar）以《谜语变奏曲（Enigma Variations）》在42岁取得突破性的成功。当然大作曲家塞萨尔·弗兰克（César Franck）的成名年纪比较接近布鲁克纳，是在57岁以他的钢琴五重奏，而他在63岁写的献给朋友结婚的礼物[《A大调小提琴奏鸣曲》](https://en.wikipedia.org/wiki/Violin_Sonata_(Franck))更是室内乐里最为人所知的之一。
 
 * [Gustav Mahler, 1860-1911](https://en.wikipedia.org/wiki/Gustav_Mahler)
 
@@ -63,7 +75,47 @@ draft: false
 
 > 德沃夏克的G大調五重奏（第77號作品）
 
+> [Sonata in A major for Violin and Piano by César Franck](https://www.youtube.com/watch?v=ayc6o0vr7w8)
+
 ### notes
+
+* 老马：我家既有鲜花，也有塑料花
+
+> 我颇欣赏美国认知科学家[唐纳德·霍夫曼（Donald Hoffman）](https://en.wikipedia.org/wiki/Donald_D._Hoffman)的知觉界面理论（Interface Theory of Perception）。霍夫曼在阐述他的理论时，常常提到一个发生在澳大利亚的有趣现象。
+
+> 1983年，Gwynne和Rentz两位昆虫学家发表了一篇短文，记述澳大利亚的一种吉丁甲虫。雄虫寻找配偶时，会被某种棕色、底部有一圈凸起小点的啤酒瓶所吸引，甚至试图与啤酒瓶交配。原来，在雄虫眼里，这些瓶子的颜色和反光很像雌虫的背。
+
+> 故事还有不那么好笑的后半截。据两位作者记载，雄虫一旦抱住酒瓶，除非有人把它弄开，否则不肯离去。有一只雄虫正在遭受蚂蚁的啃咬，就在同一个瓶子旁边，躺着一只爬满蚂蚁的死虫。
+
+> 按照霍夫曼的理论，**生物的知觉未必是对客观现实的忠实复制，而更像是一套由演化塑造、服务于生存和行动的操作界面**。甲虫的故事不足以证明他的全部理论，却十分生动地说明，**知觉线索与事物本身并不总是一一对应**。
+
+> 人也是如此。**悦耳的旋律、美丽的面孔、温柔的声音，都可能通过感官引起真实的生理和心理反应**。至于它们来自一个真实的人，还是来自人工智能，并不总是决定其能否触动我们。读到这里，也许有网友要笑了：老马看人工智能美女，不就是那只抱着啤酒瓶的甲虫吗？像，也不像。像的是，我的感官同样会被并不存在的歌手打动。不像的是，甲虫不知道瓶子是瓶子，我却知道屏幕里没有人；甲虫抱住瓶子不放，我听完了歌，可以把屏幕关掉。不过，**“知道”并不等于免疫**。如果有一天，我们明知那是酒瓶，却仍然抱着不肯松手，冷热君的担忧就应验了。
+
+> MUI theory (multimodal user interface theory) states that "perceptual experiences do not match or approximate properties of the objective world, but instead provide a simplified, species-specific, user interface to that world." Hoffman argues that conscious beings have not evolved to perceive the world as it actually is, but have evolved to perceive the world in a way that maximizes "fitness payoffs". 
+
+> book: Donald Hoffman, The Case Against Reality: How Evolution Hid the Truth from Our Eyes (2019)
+
+* 易桂鸣：斯诺最后一次访问中国
+
+![1936 Mao by Edgar Snow](mao-snow1936.jpeg)
+
+> 1970年12月18日：在两人分手前的最后一刻，毛泽东对自己与斯诺相识 35年来互相信任的关系发出感慨。他抬起手，似乎在强调自己要对斯诺说的话的份量：“我从不骗你，我相信你也不会骗我。”斯诺微笑着点头认同。毛泽东对即将分别的斯诺，说了两人此生最后一句对话：“我不是一个复杂的人，而是非常简单。我是一个打着漏雨伞的孤独僧人……”（斯诺发表在《生活》杂志上与毛泽东谈话的文章，引用了毛泽东对他说的这句话。但斯诺在中国的翻译同伴姚伟写信给他，说他搞错了。姚伟告诉斯诺，毛泽东原话“更好的翻译” 应该是：“我像一个撑着漏雨伞的和尚，藐视人间和天国的法律。” ）
+
+* 王立君：想当毛泽东，他缺了两样东西
+
+> 想成为(第二个)毛泽东，他(习近平)至少缺少两样东西：一是毛泽东的文化与历史底蕴，二是毛泽东在长期革命战争中形成的个人威望。
+
+> 2016年，习近平被正式确立为党中央的核心；2017年，以其名字命名的指导思想写入党章；2018年，国家主席连续任职不得超过两届的宪法规定被取消；2022年，他第三次担任中共中央总书记。
+
+* [Marina Warner, 1946, English historian, Professor of literature](https://en.wikipedia.org/wiki/Marina_Warner)
+
+> Managing Monsters: Six Myths of Our Time, 1994 BBC's Reith Lectures
+
+> Fantastic Metamorphoses, Other Worlds (Oxford University Press, 2002)
+
+> Fairy Tale: A Very Short Introduction (Oxford University Press, 2018)
+
+> Sanctuary: Ways of Telling, Ways of Dwelling (William Collins, 2025)
 
 * book: Teresa M. Bejan, First Among Equals: Visions of Equality Before Egalitarianism, 2026
 
