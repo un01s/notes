@@ -9,10 +9,31 @@
     <lastBuildDate>Thu, 31 Dec 2026 05:12:31 -0600</lastBuildDate>
     <atom:link href="https://un01s.github.io/notes/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Book</title>
+      <link>https://un01s.github.io/notes/tags/book/</link>
+      <pubDate>Thu, 31 Dec 2026 05:12:31 -0600</pubDate>
+      <guid>https://un01s.github.io/notes/tags/book/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cuba</title>
+      <link>https://un01s.github.io/notes/tags/cuba/</link>
+      <pubDate>Thu, 31 Dec 2026 05:12:31 -0600</pubDate>
+      <guid>https://un01s.github.io/notes/tags/cuba/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Fairy Tale</title>
       <link>https://un01s.github.io/notes/tags/fairy-tale/</link>
       <pubDate>Thu, 31 Dec 2026 05:12:31 -0600</pubDate>
       <guid>https://un01s.github.io/notes/tags/fairy-tale/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>南美</title>
+      <link>https://un01s.github.io/notes/tags/%E5%8D%97%E7%BE%8E/</link>
+      <pubDate>Thu, 31 Dec 2026 05:12:31 -0600</pubDate>
+      <guid>https://un01s.github.io/notes/tags/%E5%8D%97%E7%BE%8E/</guid>
       <description></description>
     </item>
     <item>
@@ -534,13 +555,6 @@
       <description></description>
     </item>
     <item>
-      <title>Book</title>
-      <link>https://un01s.github.io/notes/tags/book/</link>
-      <pubDate>Sat, 22 Aug 2026 06:50:30 -0600</pubDate>
-      <guid>https://un01s.github.io/notes/tags/book/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Dietrich Bonhoeffer</title>
       <link>https://un01s.github.io/notes/tags/dietrich-bonhoeffer/</link>
       <pubDate>Sat, 22 Aug 2026 06:50:30 -0600</pubDate>
@@ -737,7 +751,7 @@
       <description></description>
     </item>
     <item>
-      <title>AI</title>
+      <title>Ai</title>
       <link>https://un01s.github.io/notes/tags/ai/</link>
       <pubDate>Sun, 12 Jul 2026 05:51:23 -0600</pubDate>
       <guid>https://un01s.github.io/notes/tags/ai/</guid>
@@ -1745,7 +1759,7 @@
       <description></description>
     </item>
     <item>
-      <title>Usa</title>
+      <title>USA</title>
       <link>https://un01s.github.io/notes/tags/usa/</link>
       <pubDate>Fri, 27 Jun 2025 20:21:01 -0600</pubDate>
       <guid>https://un01s.github.io/notes/tags/usa/</guid>
