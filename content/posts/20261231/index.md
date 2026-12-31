@@ -1,7 +1,7 @@
 ---
 title: "an outsider"
 date: 2026-12-31T05:12:31-06:00
-tags: ["fairy tale"]
+tags: ["fairy tale", "cuba", "南美", "book"]
 draft: false
 ---
 
