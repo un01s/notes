@@ -47,7 +47,7 @@ draft: false
 
 > [冰川国家公园(Parque Nacional Los Glaciares)在阿根廷南部](https://en.wikipedia.org/wiki/Los_Glaciares_National_Park)，内共有47条发源于巴塔哥尼亚冰原的冰川，其中最著名的是[莫雷诺大冰川(Glaciar Perito Moreno)](https://en.wikipedia.org/wiki/Perito_Moreno_Glacier)。[巴塔哥尼亚冰原(Patagonia)](https://en.wikipedia.org/wiki/Patagonia)是地球上除南极大陆和格陵兰岛以外，第三大冰雪覆盖的陆地（在世界的其他地方，冰川至少要在平均海拔高于2500米的高度处才开始形成，但由于这里冰川的规模较大，1500米时即形成了冰川。）。[阿根廷湖(Lago Argentino)](https://en.wikipedia.org/wiki/Lake_Argentino)是南美洲著名的冰川湖之一，它接纳来自周围150多条冰河的冰流和冰块。
 
-|[Glaciar Moreno](moreno.jpeg)
+![Glaciar Moreno](moreno.jpeg)
 
 > 圣卢西亚山Cerro Santa Lucia。她在圣地亚哥的中心，是那种不高，却有意蕴的地方。它更像一枚嵌在城市历史书页里的书签，而不是一座真正意义上的山。圣卢西亚约 70 米高。进门不要票，但是要填写参观人的信息。巴洛克与新古典混合的石阶层层叠叠，喷泉，露台，棕榈，三角梅，蓝楹与仙人掌，让它像一座隐蔽在城中的欧洲空中花园。我们拾阶而上，现代圣地亚哥的街道棋盘式铺开，站在高处，可以看到远处安第斯山脉，像一堵灰红色的凝固壁画。我头一次意识到，一座城市可以如此近距离地被群山环绕着。这里是圣地亚哥的起点。1541 年，西班牙征服者，佩德罗·巴尔迪维亚就在这座山脚下建立了圣地亚哥。原名来自原住民语言 Huelen后被改名为 Santa Lucia， 象征殖民与天主教的影响。因此，这也是城市第一次被命名，被观看，被占据的地方。智利和阿根廷不太一样。阿国主要是意大利移民的城市国家，没有什么土著人，而智利人有一大部分是杂交后代。
 
