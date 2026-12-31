@@ -21,6 +21,8 @@ draft: false
 
 > In Venezuela, interim president Delcy Rodriguez was quick to signal her willingness to work with the US government shortly after US military commandos extradited Venezuelan President Nicolas Maduro. However, experts say there is no comparable US-aligned figure in Cuba who could quickly step into a power vacuum.
 
+人类就像一条生生不息的河流，左冲右突。而人类的文明就像河岸，没有所谓的左右。一方面，河岸就像人工筑起的堤坝在引导着河流；另一方面，或许可以这么说，河流恣意纵横，岸不过是自然而然形成的阻挡。In praise of flood. 让我们赞颂河流。
+
 ### notes
 
 * 思羽：南美散记 
