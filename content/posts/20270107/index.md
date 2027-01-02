@@ -1,11 +1,19 @@
 ---
-title: "manmade and  meta-physics"
+title: "manmade and meta-physics"
 date: 2027-01-01T05:27:01-06:00
 tags: ["metaphysics", "edge-plating", "PCB", "pixelblaze"]
 draft: false
 ---
 
 ### notes
+
+* from a post by [Andrianna Tan](https://mastodon.social/@skinnylatte) 
+
+> [Henderson Waves bridge](https://en.wikipedia.org/wiki/Henderson_Waves): connecting Mount Faber (花柏山) and Telok Blangah Hill Park (直落布兰雅山公园). 
+
+> [Henderson Secondary School, 达善中学](https://en.wikipedia.org/wiki/Henderson_Secondary_School): established in 1974 and closed and merged with Bukit Merah Secondary School in 2017. Henderson wave bridge was just behind Henderson highschool.
+
+> [the Interlace apartment building in Singapore](https://en.wikipedia.org/wiki/The_Interlace): completed in 2013.
 
 * [edge-plating](https://jlcpcb.com/help/article/pcb-design-instructions-for-edge-plating)
 
