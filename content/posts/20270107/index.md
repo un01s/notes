@@ -1,11 +1,28 @@
 ---
 title: "manmade and  meta-physics"
 date: 2027-01-01T05:27:01-06:00
-tags: ["metaphysics"]
+tags: ["metaphysics", "edge-plating", "PCB", "pixelblaze"]
 draft: false
 ---
 
 ### notes
+
+* [edge-plating](https://jlcpcb.com/help/article/pcb-design-instructions-for-edge-plating)
+
+* [ElectroMage](https://electromage.com/)
+
+> [Ben Hencke](https://www.bhencke.com/)
+
+> [Ben Hencke Github](https://github.com/simap)
+
+* Paul Sonne: 在深圳华强北，一个中国梦和一个美国难题
+
+> 中国深圳华强北被公认为全球最大的电子市场，一座专门为它建的博物馆强调了这种
+白手起家的精神，宣称：“勇者追梦，一往无前。”
+
+* 储百亮(Chris Buckley): 间谍、幌子公司和走私：中国如何窃取台湾芯片技术 2026-12-25 NYTimes
+
+> 台湾在先进芯片领域的主导地位常被形容为“硅盾”，有助于威慑宣称台湾为其领土一部分的中国，令其不敢贸然发动入侵。一场使芯片工厂停产的战争将对包括中国自身在内的全球经济造成灾难性打击，并给美国提供保卫台湾的理由。
 
 * book: The Telephone: A New History, by James Gleick
 
