@@ -2,10 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://un01s.github.io/notes/tags/edge-plating/</loc>
+    <lastmod>2027-01-01T05:27:01-06:00</lastmod>
+  </url><url>
     <loc>https://un01s.github.io/notes/posts/20270107/</loc>
     <lastmod>2027-01-01T05:27:01-06:00</lastmod>
   </url><url>
     <loc>https://un01s.github.io/notes/tags/metaphysics/</loc>
+    <lastmod>2027-01-01T05:27:01-06:00</lastmod>
+  </url><url>
+    <loc>https://un01s.github.io/notes/tags/pcb/</loc>
+    <lastmod>2027-01-01T05:27:01-06:00</lastmod>
+  </url><url>
+    <loc>https://un01s.github.io/notes/tags/pixelblaze/</loc>
     <lastmod>2027-01-01T05:27:01-06:00</lastmod>
   </url><url>
     <loc>https://un01s.github.io/notes/posts/</loc>
@@ -365,6 +374,9 @@
     <loc>https://un01s.github.io/notes/posts/20260805/</loc>
     <lastmod>2026-08-05T09:16:23-06:00</lastmod>
   </url><url>
+    <loc>https://un01s.github.io/notes/tags/c-compiler/</loc>
+    <lastmod>2026-07-30T14:10:47-06:00</lastmod>
+  </url><url>
     <loc>https://un01s.github.io/notes/tags/david-milch/</loc>
     <lastmod>2026-07-30T14:10:47-06:00</lastmod>
   </url><url>
@@ -372,6 +384,9 @@
     <lastmod>2026-07-30T14:10:47-06:00</lastmod>
   </url><url>
     <loc>https://un01s.github.io/notes/posts/20260730/</loc>
+    <lastmod>2026-07-30T14:10:47-06:00</lastmod>
+  </url><url>
+    <loc>https://un01s.github.io/notes/tags/%E6%B1%AA%E7%B2%BE%E5%8D%AB/</loc>
     <lastmod>2026-07-30T14:10:47-06:00</lastmod>
   </url><url>
     <loc>https://un01s.github.io/notes/tags/empire/</loc>
@@ -1692,9 +1707,6 @@
     <lastmod>2023-11-27T10:05:05-07:00</lastmod>
   </url><url>
     <loc>https://un01s.github.io/notes/posts/20231127/</loc>
-    <lastmod>2023-11-27T10:05:05-07:00</lastmod>
-  </url><url>
-    <loc>https://un01s.github.io/notes/tags/pcb/</loc>
     <lastmod>2023-11-27T10:05:05-07:00</lastmod>
   </url><url>
     <loc>https://un01s.github.io/notes/tags/process/</loc>

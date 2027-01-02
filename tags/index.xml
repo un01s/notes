@@ -9,10 +9,31 @@
     <lastBuildDate>Fri, 01 Jan 2027 05:27:01 -0600</lastBuildDate>
     <atom:link href="https://un01s.github.io/notes/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Edge-Plating</title>
+      <link>https://un01s.github.io/notes/tags/edge-plating/</link>
+      <pubDate>Fri, 01 Jan 2027 05:27:01 -0600</pubDate>
+      <guid>https://un01s.github.io/notes/tags/edge-plating/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Metaphysics</title>
       <link>https://un01s.github.io/notes/tags/metaphysics/</link>
       <pubDate>Fri, 01 Jan 2027 05:27:01 -0600</pubDate>
       <guid>https://un01s.github.io/notes/tags/metaphysics/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pcb</title>
+      <link>https://un01s.github.io/notes/tags/pcb/</link>
+      <pubDate>Fri, 01 Jan 2027 05:27:01 -0600</pubDate>
+      <guid>https://un01s.github.io/notes/tags/pcb/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pixelblaze</title>
+      <link>https://un01s.github.io/notes/tags/pixelblaze/</link>
+      <pubDate>Fri, 01 Jan 2027 05:27:01 -0600</pubDate>
+      <guid>https://un01s.github.io/notes/tags/pixelblaze/</guid>
       <description></description>
     </item>
     <item>
@@ -695,6 +716,13 @@
       <description></description>
     </item>
     <item>
+      <title>C-Compiler</title>
+      <link>https://un01s.github.io/notes/tags/c-compiler/</link>
+      <pubDate>Thu, 30 Jul 2026 14:10:47 -0600</pubDate>
+      <guid>https://un01s.github.io/notes/tags/c-compiler/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>David Milch</title>
       <link>https://un01s.github.io/notes/tags/david-milch/</link>
       <pubDate>Thu, 30 Jul 2026 14:10:47 -0600</pubDate>
@@ -706,6 +734,13 @@
       <link>https://un01s.github.io/notes/tags/herman-melville/</link>
       <pubDate>Thu, 30 Jul 2026 14:10:47 -0600</pubDate>
       <guid>https://un01s.github.io/notes/tags/herman-melville/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>汪精卫</title>
+      <link>https://un01s.github.io/notes/tags/%E6%B1%AA%E7%B2%BE%E5%8D%AB/</link>
+      <pubDate>Thu, 30 Jul 2026 14:10:47 -0600</pubDate>
+      <guid>https://un01s.github.io/notes/tags/%E6%B1%AA%E7%B2%BE%E5%8D%AB/</guid>
       <description></description>
     </item>
     <item>
@@ -758,7 +793,7 @@
       <description></description>
     </item>
     <item>
-      <title>Ai</title>
+      <title>AI</title>
       <link>https://un01s.github.io/notes/tags/ai/</link>
       <pubDate>Sun, 12 Jul 2026 05:51:23 -0600</pubDate>
       <guid>https://un01s.github.io/notes/tags/ai/</guid>
@@ -1766,7 +1801,7 @@
       <description></description>
     </item>
     <item>
-      <title>USA</title>
+      <title>Usa</title>
       <link>https://un01s.github.io/notes/tags/usa/</link>
       <pubDate>Fri, 27 Jun 2025 20:21:01 -0600</pubDate>
       <guid>https://un01s.github.io/notes/tags/usa/</guid>
@@ -2855,13 +2890,6 @@
       <link>https://un01s.github.io/notes/tags/anne-barela/</link>
       <pubDate>Mon, 27 Nov 2023 10:05:05 -0700</pubDate>
       <guid>https://un01s.github.io/notes/tags/anne-barela/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Pcb</title>
-      <link>https://un01s.github.io/notes/tags/pcb/</link>
-      <pubDate>Mon, 27 Nov 2023 10:05:05 -0700</pubDate>
-      <guid>https://un01s.github.io/notes/tags/pcb/</guid>
       <description></description>
     </item>
     <item>
